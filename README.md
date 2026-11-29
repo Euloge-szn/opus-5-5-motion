@@ -26,15 +26,15 @@ Il contient tout ce qu'il faut pour fabriquer des vidéos animées avec Claude e
 
 | Dossier ou fichier | À quoi il sert |
 |---|---|
-| `.claude/skills/` | Les skills Remotion : le manuel de savoir-faire de Claude pour les animations |
+| `.claude/skills/` | Les skills Remotion (le manuel de savoir-faire de Claude pour les animations) et 3 skills de la formation : les bonnes pratiques vidéo, la voix off « toc toc » et les vidéos IA réalistes |
 | `CLAUDE.md` | Ton fichier de règles de départ, à compléter avec ton projet |
 | `public/` | Tes ingrédients : voix, images, sons, musique |
 | `public/rushs/` | Tes vidéos filmées à monter |
 | `mes-videos/` | Les vidéos finies |
 | `src/` | Le code des vidéos (c'est Claude qui l'écrit) |
-| `outils/` | Transcrire une voix et la comparer au script |
+| `outils/` | Transcrire une voix, la comparer au script et couper ses blancs |
 
 ## À savoir
 
 - Remotion est gratuit pour les particuliers et les entreprises de 3 personnes ou moins. Au-delà, une licence entreprise est demandée (voir remotion.pro).
-- Les skills de `.claude/skills/` sont ceux publiés par l'équipe Remotion (`remotion-dev/skills`).
+- Les skills `remotion-*` de `.claude/skills/` sont ceux publiés par l'équipe Remotion (`remotion-dev/skills`). Les skills `bonnes-pratiques-video`, `voix-toc` et `ia-realiste` sont ceux de la formation.

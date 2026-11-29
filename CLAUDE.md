@@ -7,6 +7,10 @@ Chaque fois qu'on décide quelque chose de nouveau, on l'ajoute ici (« ajoute �
 
 - Si le dossier `node_modules` n'existe pas, le projet n'est pas encore installé : suivre `INSTALLATION.md` avant toute autre chose.
 - Les skills Remotion sont dans `.claude/skills/`. Les utiliser pour tout ce qui touche à Remotion (animation, sons, sous-titres, rendu).
+- Trois skills de la formation sont aussi dans `.claude/skills/` :
+  - `bonnes-pratiques-video` : les règles qui font « pro », à suivre pour chaque nouvelle vidéo et à chaque amélioration ;
+  - `voix-toc` : préparer, contrôler et rythmer une voix off faite dans Google AI Studio ;
+  - `ia-realiste` : écrire les prompts de vidéos IA réalistes (Google Flow ou autre), avec un geste naturel toutes les 2 secondes.
 
 ## La personne avec qui tu travailles
 
@@ -53,7 +57,7 @@ Chaque fois qu'on décide quelque chose de nouveau, on l'ajoute ici (« ajoute �
 - `public/rushs/` : les vidéos filmées à monter.
 - `src/` : le code des vidéos (c'est Claude qui l'écrit).
 - `mes-videos/` : les vidéos finies (MP4). Toujours y ranger les rendus, avec un nom clair (`pub-boutique-v2.mp4`).
-- `outils/` : `transcrire.py` (transcrire une voix ou un rush, mot par mot) et `comparer.py` (vérifier que la voix dit bien le script).
+- `outils/` : `transcrire.py` (transcrire une voix ou un rush, mot par mot), `comparer.py` (vérifier que la voix dit bien le script) et `toc.py` (raccourcir les blancs de la voix, pour un rythme « toc toc »).
 - Quand la personne parle du « dossier voix », « images », « sons », « clips » ou « rushs », il s'agit de `public/voix/`, `public/images/`, `public/sons/`, `public/clips/` et `public/rushs/` : Remotion ne lit que ce qui est dans `public/`. Les créer s'ils n'existent pas. Si elle a déposé un fichier ailleurs dans le projet, le déplacer au bon endroit et le lui dire.
 
 ## Les modèles réutilisables
@@ -63,7 +67,7 @@ Chaque fois qu'on décide quelque chose de nouveau, on l'ajoute ici (« ajoute �
 
 ## La voix off
 
-- La voix se fait dans Google AI Studio (synthèse vocale) à partir d'un texte préparé par Claude : chiffres écrits en toutes lettres.
+- La voix se fait dans Google AI Studio (synthèse vocale) à partir d'un texte préparé par Claude : chiffres écrits en toutes lettres. Suivre le skill `voix-toc` (voix, style, contrôle, blancs coupés).
 - Après chaque voix déposée : `python outils/transcrire.py`, puis `python outils/comparer.py` avec le script. La voix peut ajouter, sauter ou répéter des phrases : le signaler, avec le moment exact.
 - Caler les animations sur les temps des mots du fichier `.mots.json`, jamais à l'œil.
 
