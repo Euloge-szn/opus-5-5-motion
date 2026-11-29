@@ -2,6 +2,7 @@
 python outils/toc.py entree.wav sortie.wav [blanc_garde_s=0.09] [seuil_db=-38]
 Les blancs plus longs que blanc_garde sont réduits à blanc_garde, avec un fondu de 8 ms."""
 import sys, subprocess, numpy as np
+sys.stdout.reconfigure(encoding="utf-8")  # accents lisibles dans le terminal Windows
 src, dst = sys.argv[1], sys.argv[2]
 garde = float(sys.argv[3]) if len(sys.argv) > 3 else 0.09
 seuil = float(sys.argv[4]) if len(sys.argv) > 4 else -38
